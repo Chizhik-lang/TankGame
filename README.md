@@ -58,3 +58,10 @@ TankGame — настольная аркадная игра, разработа�
 - Операционная система Windows
 - .NET Framework 4.8
 - Клавиатура и монитор
+
+## 📥 Скачать игру
+
+[![Скачать игру для Windows](https://img.shields.io/badge/Скачать_игру-Windows-238636?style=for-the-badge&logo=windows)](https://github.com/Chizhik-lang/TankGame/releases/latest/download/TankGame_Windows.zip)
+
+Распакуйте архив и запустите `TankGame.exe`.
+Установка игры и Visual Studio не требуются.
